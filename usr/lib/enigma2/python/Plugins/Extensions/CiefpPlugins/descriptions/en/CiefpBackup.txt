@@ -1,0 +1,43 @@
+🇬🇧 English Description
+CiefpBackup v1.0 - The Ultimate API Key & Settings Manager
+
+Setup a completely functional Enigma2 image in less than 11 minutes!
+Here is the ultimate workflow: 
+Flash a new image, use CiefpEasySetup to install all your favorite plugins with one click in about 10 minutes, 
+and then use CiefpBackup to restore your API keys, playlists, and plugin layouts in just 2 seconds.
+Absolutely everything exactly as it was on your old setup!
+
+Tired of losing your API keys, playlists, and personal configurations every time you flash a new image or test a different setup? 
+CiefpBackup is here to save you hours of tedious manual work!
+This powerful utility is designed to automatically discover, save, and restore all your essential personal files and API keys across your Enigma2 system.
+
+Key Features:
+
+Auto-Discovery: 
+Automatically scans your system to find known API key files (TMDB, OMDB, GROQ, SUBDL, etc.) 
+and configuration files (playlists, portals, oscam.server) for both Ciefp plugins and popular third-party plugins (Xtreamity, EStalker, XKlass, etc.).
+
+Fully Customizable: 
+The built-in editor allows you to easily add new file names to search for, or define new search paths, 
+making the plugin adaptable to any future plugin or custom setup.
+
+Smart Save & Restore: 
+Save all your keys and configs with one click. Restore them just as easily after a fresh image installation.
+
+Intelligent settings File Handling: 
+No more losing your network and tuner settings! The plugin extracts only the API keys from the main settings file for backup, 
+and can safely wipe them before sharing an image backup, leaving the rest of the system untouched.
+
+USB/HDD Export & Import: 
+Create a single backup file and store it on a USB drive or HDD. Import it back with one click after a reflash.
+
+Safety First:
+Automatically creates pre-delete snapshots and handles Enigma2 restarts safely to ensure changes are applied without freezing your receiver.
+
+Important Note: 
+Please make sure the desired plugins are installed on your system before restoring their configuration files. 
+The backup plugin intentionally skips files if the destination folder does not exist, preventing system clutter.
+
+Stop typing your keys manually. Install CiefpBackup, save your setup, and flash with confidence!
+
+..:: Ciefp Settings ::..

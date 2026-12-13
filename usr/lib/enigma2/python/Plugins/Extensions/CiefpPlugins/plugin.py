@@ -22,7 +22,7 @@ import uuid
 import json
 from Components.config import ConfigText
 # Plugin version
-PLUGIN_VERSION = "4.8"
+PLUGIN_VERSION = "4.9"
 
 # Setup logging
 LOG_FILE = "/tmp/ciefp_plugin.log"
@@ -130,6 +130,7 @@ PLUGIN_LIST = [
     ("CiefpParabolaCZ", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpParabolaCZ.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpParabolaCZ/main/installer.sh -O - | /bin/sh", "CiefpParabolaCZ", "CiefpParabolaCZ"),
     ("CiefpSRTplayer", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpSRTplayer.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpSRTplayer/main/installer.sh -O - | /bin/sh", "CiefpSRTplayer", "CiefpSRTplayer"),
     ("CiefpEasySetup", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpEasySetup.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpEasySetup/main/installer.sh -O - | /bin/sh", "CiefpEasySetup", "CiefpEasySetup"),
+    ("CiefpBackup", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpBackup.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpBackup/main/installer.sh -O - | /bin/sh", "CiefpBackup", "CiefpBackup"),
     ("CiefpPicturePlayer", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpPicturePlayer.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpPicturePlayer/main/installer.sh -O - | /bin/sh", "CiefpPicturePlayer", "CiefpPicturePlayer"),
     ("CiefpVideoPlayer", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpVideoPlayer.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpVideoPlayer/main/installer.sh -O - | /bin/sh", "CiefpVideoPlayer", "CiefpVideoPlayer"),
     ("CiefpYouTube", "/usr/lib/enigma2/python/Plugins/Extensions/CiefpPlugins/icons/CiefpYouTube.png", "wget -q --no-check-certificate https://raw.githubusercontent.com/ciefp/CiefpYouTube/main/installer.sh -O - | /bin/sh", "CiefpYouTube", "CiefpYouTube"),
@@ -832,7 +833,7 @@ class CiefpPluginsPanel(Screen):
         self["page_label"] = Label()
         self["status_label"] = Label("")
         self["logo"] = Pixmap()
-        self["title"] = Label(f"..:: Ciefp Plugins (NO.48) ::.. (Version {PLUGIN_VERSION})")
+        self["title"] = Label(f"..:: Ciefp Plugins (NO.49) ::.. (Version {PLUGIN_VERSION})")
         self["separator0"] = Label()
         self["separator1"] = Label()
         self["separator3"] = Label()
@@ -1143,4 +1144,4 @@ def main(session, **kwargs):
 
 def Plugins(**kwargs):
     from Plugins.Plugin import PluginDescriptor
-    return [PluginDescriptor(name="Ciefp Plugins", description=f"Panel for Ciefp plugins NO.48 (Version {PLUGIN_VERSION})", where=PluginDescriptor.WHERE_PLUGINMENU, fnc=main, icon="plugin.png")]
+    return [PluginDescriptor(name="Ciefp Plugins", description=f"Panel for Ciefp plugins NO.49 (Version {PLUGIN_VERSION})", where=PluginDescriptor.WHERE_PLUGINMENU, fnc=main, icon="plugin.png")]
