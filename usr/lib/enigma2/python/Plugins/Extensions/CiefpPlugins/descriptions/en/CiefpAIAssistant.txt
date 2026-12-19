@@ -1,0 +1,49 @@
+
+🇬🇧 CiefpAI Assistant v1.0 — Your Enigma2. Your AI.
+
+CiefpAI Assistant is an advanced AI assistant for Enigma2 receivers that combines the power of a large language model 
+(Groq openai/gpt-oss-120b) with local data from your receiver. 
+This is my 50th plugin, created in collaboration with artificial intelligence 
+and that is exactly why it is AI-inspired and built as a true „AI-native“ plugin for the Enigma2 community.
+
+What the plugin can do
+Chat with AI assistant — answers in Serbian, English, Croatian, Bosnian, German, and with auto language detection in any other language you ask in.
+
+Local tools (tool calling):
+get_system_info — image version, kernel, uptime, memory, disk, temperature, satellites/services count
+get_log_summary / search_logs / list_log_files — crash logs and debug log overview
+get_weather — current weather and short forecast (Open-Meteo)
+search_epg / search_epg_time — EPG search by keyword, genre and/or satellite
+list_groups / list_epg_sources — list of thematic bouquets and EPG sources
+Internet search (browser_search) — real-time information (sports matches, movies, TV series, news).
+
+Local EPG Browser — EPG overview without AI, without internet and without spending tokens. 
+Left list of bouquets (names from #NAME), right list of channels, left/right/up/down navigation, EPG view for selected channel.
+
+Predefined questions — in Serbian and English (and other languages if you add a file). You choose which file is used in Settings.
+Sessions and history — each plugin open is a new session; old conversations are saved and can be loaded from the History screen.
+Automatic cleanup — limits the number of messages per chat and the number of saved chats.
+
+Quick guide
+Install the plugin via installer.sh (wget).
+Create a Groq API key at console.groq.com/keys (free tier is enough).
+
+Set the key in one of two ways:
+BLUE: Settings → Groq API Key → enter the key
+Or save it to file: /etc/enigma2/CiefpAiAssistant/groqapikey.txt
+
+Open the plugin from the Plugin Menu.
+
+Ask anything:
+OK → opens menu (Virtual Keyboard, Predefined Questions, EPG Browser)
+GREEN: Send — send message
+YELLOW: New chat — new session in the same session
+BLUE: Settings — settings
+INFO: History — conversation history
+EXIT: Close — close
+
+Note
+Besides predefined questions, you can also send regular messages via virtual keyboard 
+the AI will answer any question, whether about the receiver, programming, movies, sports, or general knowledge.
+
+..:: Ciefp Plugins ::..
